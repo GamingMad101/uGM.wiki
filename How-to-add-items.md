@@ -1,6 +1,7 @@
 all your items need to go in items.lua (uGM/gamemode/database/items.lua)
 
-`uGM_items["table1"] = {
+`
+uGM_items["table1"] = {
 					name	= "A Normal Table",
 					desc	= "The finest of ikea furnature",
 					ent		= "item_basic",
