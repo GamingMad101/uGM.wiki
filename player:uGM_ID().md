@@ -11,4 +11,4 @@ Prints the player's uGM ID
 `print( ply:uGM_ID() )`
 
 **Output:**  
-The Players ID as a string. In my case it is 76561198123879717
+`76561198123879717`
