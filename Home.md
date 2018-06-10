@@ -8,7 +8,7 @@ Useful Pages for Players:
 
 
 Useful Pages for Server Owners:
-[How to add items](https://github.com/GamingMad101/uGM/wiki/How-to-add-items)
+* [How to add items](https://github.com/GamingMad101/uGM/wiki/How-to-add-items)
 
 Useful Pages for Developers:
-[How to add items](https://github.com/GamingMad101/uGM/wiki/How-to-add-items)
+* [How to add items](https://github.com/GamingMad101/uGM/wiki/How-to-add-items)
