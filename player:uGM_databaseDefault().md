@@ -1,14 +1,11 @@
 # player:uGM_databaseDefault() ![Serverside](https://raw.githubusercontent.com/GamingMad101/uGM/master/WikiMedia/server.png)
 ## Description
-
-Returns the players unique uGM ID ( currently steam64, but allows for other allocation methods.)
+Resets the players database to default, this should only be used reset a player or if a database doesn't already exist.
 ## Returns
-[String](https://wiki.garrysmod.com/page/Category:string)  
-The Players Steam64 ID
-
+nil
 ## Example
-Prints the player's uGM ID  
-`print( ply:uGM_ID() )`
+Reset Player 1's Database
+`Entity(1):uGM_databaseDefault()`
 
 **Output:**  
-The Players ID as a string. In my case it is 76561198123879717
+none
