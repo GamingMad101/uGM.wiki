@@ -3,3 +3,12 @@
 Here you should find EVERYTHING from how to play to how to develop.
 
 Good luck, have fun!
+
+Useful Pages for Players:
+
+
+Useful Pages for Server Owners:
+https://github.com/GamingMad101/uGM/wiki/How-to-add-items
+
+Useful Pages for Developers:
+https://github.com/GamingMad101/uGM/wiki/How-to-add-items
